@@ -1,0 +1,15 @@
+{
+  "healthy": true,
+  "models": ["example-only"],
+  "inflight": 3,
+  "requests": 112,
+  "tokens": 14.1,
+  "ttft": 191,
+  "response": 1244,
+  "rpm": 4,
+  "workers": 2,
+  "modelMemory": 3221225472,
+  "queue": 2,
+  "failed": 1,
+  "worker": 74
+}

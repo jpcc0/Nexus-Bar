@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "atlas",
+      "name": "atlas",
+      "host": "lab-atlas",
+      "role": "Control plane",
+      "mount": "/",
+      "probe": "",
+      "proxmox": false
+    },
+    {
+      "id": "cove",
+      "name": "cove",
+      "host": "lab-cove",
+      "role": "Worker",
+      "mount": "/",
+      "probe": "",
+      "proxmox": false
+    },
+    {
+      "id": "ember",
+      "name": "ember",
+      "host": "lab-ember",
+      "role": "Inference",
+      "mount": "/",
+      "probe": "",
+      "proxmox": false
+    },
+    {
+      "id": "lumen",
+      "name": "lumen",
+      "host": "lab-lumen",
+      "role": "Storage",
+      "mount": "/",
+      "probe": "",
+      "proxmox": false
+    }
+  ],
+  "endpoints": [],
+  "context": "",
+  "k3s": false,
+  "volumeStats": false,
+  "local": 3,
+  "remote": 15,
+  "services": 30,
+  "timeout": 6,
+  "saver": false,
+  "retention": 30,
+  "appearance": "System",
+  "menu": [
+    "CPU",
+    "RAM",
+    "Nodes"
+  ],
+  "refresh": {
+    "Nodes": 15
+  },
+  "showIcon": true,
+  "notify": false,
+  "recover": true,
+  "sustain": 2,
+  "cooldown": 900,
+  "thresholds": {
+    "cpu": 90,
+    "ram": 90,
+    "temp": 75,
+    "disk": 85,
+    "latency": 150,
+    "health": 80
+  },
+  "muted": [],
+  "tailscale": false
+}
